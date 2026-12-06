@@ -1,0 +1,24 @@
+{
+"properties": [
+    {
+    "name": "app.jwt.secret",
+    "type": "java.lang.String",
+    "description": "Secret key used to sign and validate JWT tokens."
+    },
+    {
+    "name": "app.jwt.expiration",
+    "type": "java.lang.Long",
+    "description": "JWT token expiration time in milliseconds."
+    },
+    {
+    "name": "app.ai.base-url",
+    "type": "java.lang.String",
+    "description": "Base URL of the Python fraud detection AI service."
+    },
+    {
+    "name": "app.ai.timeout-seconds",
+    "type": "java.lang.Integer",
+    "description": "Timeout in seconds for requests to the AI service."
+    }
+]
+}
